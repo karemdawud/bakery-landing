@@ -1,0 +1,393 @@
+/* ============================================================
+   1. THE COLOURS
+   Change these to change the whole page.
+   ============================================================ */
+:root {
+  --background: #fdfaf5;   /* warm off white */
+  --surface: #ffffff;
+  --ink: #241c15;          /* dark brown, almost black */
+  --muted: #6d6258;
+  --line: #ece3d8;
+  --accent: #b4531f;       /* baked crust orange */
+  --accent-dark: #8f3f14;
+}
+
+/* ============================================================
+   2. THE BASICS
+   ============================================================ */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--background);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;   /* a warm serif for a bakery */
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+h1,
+h2,
+h3,
+.nav,
+.button,
+.price,
+.demo-bar {
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* The thin bar at the very top that says this is a demo. */
+.demo-bar {
+  margin: 0;
+  padding: 8px 16px;
+  background-color: var(--ink);
+  color: #f6efe6;
+  font-size: 0.78rem;
+  text-align: center;
+  letter-spacing: 0.02em;
+}
+
+/* ============================================================
+   3. THE HEADER AND THE MENU
+   ============================================================ */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: rgba(253, 250, 245, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background-color: var(--accent);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-name {
+  font-size: 1rem;
+  letter-spacing: -0.01em;
+}
+
+/* The menu button is hidden on a laptop and shown on a phone. */
+.menu-button {
+  display: none;
+  padding: 8px 14px;
+  font-size: 0.9rem;
+  font-family: inherit;
+  color: var(--ink);
+  background-color: transparent;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 22px;
+}
+
+.nav a {
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.nav a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* ============================================================
+   4. THE HERO
+   ============================================================ */
+.hero {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 56px 20px 40px;
+}
+
+.kicker {
+  margin: 0 0 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.hero h1 {
+  margin: 0 0 18px;
+  font-size: clamp(2rem, 6vw, 3.2rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  max-width: 16ch;      /* keeps the headline short and punchy */
+}
+
+.hero-text {
+  margin: 0 0 26px;
+  max-width: 52ch;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* ============================================================
+   5. THE BUTTONS
+   ============================================================ */
+.button {
+  display: inline-block;
+  padding: 12px 22px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--ink);
+  background-color: transparent;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.button:hover {
+  text-decoration: none;
+  border-color: #d9cdbf;
+  background-color: #f6efe6;
+}
+
+.button-main {
+  color: #ffffff;
+  background-color: var(--accent);
+  border-color: var(--accent);
+}
+
+.button-main:hover {
+  background-color: var(--accent-dark);
+  border-color: var(--accent-dark);
+}
+
+/* ============================================================
+   6. THE SECTIONS, THE CARDS AND THE GALLERY
+   ============================================================ */
+.section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 44px 20px;
+  border-top: 1px solid var(--line);
+}
+
+.section h2 {
+  margin: 0 0 6px;
+  font-size: 1.5rem;
+  letter-spacing: -0.01em;
+}
+
+.section-lead {
+  margin: 0 0 24px;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+
+.cards {
+  display: grid;
+  gap: 14px;
+}
+
+.card {
+  background-color: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.card h3 {
+  margin: 0 0 6px;
+  font-size: 1.1rem;
+}
+
+.card p {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 0.96rem;
+}
+
+.price {
+  margin: 0;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* The gallery tiles stand in for photos. */
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.tile {
+  aspect-ratio: 4 / 3;
+  border-radius: 12px;
+  border: 1px dashed #d9cdbf;
+  background-image: linear-gradient(135deg, #f4ece1 25%, #fdfaf5 25%, #fdfaf5 50%, #f4ece1 50%, #f4ece1 75%, #fdfaf5 75%);
+  background-size: 18px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tile span {
+  padding: 6px 12px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+
+/* ============================================================
+   7. THE CONTACT BLOCK
+   ============================================================ */
+.contact {
+  display: grid;
+  gap: 18px;
+}
+
+.contact h3 {
+  margin: 0 0 4px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.contact p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.96rem;
+}
+
+/* ============================================================
+   8. THE FOOTER
+   ============================================================ */
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 22px 20px 40px;
+}
+
+.site-footer p {
+  max-width: 1000px;
+  margin: 0 auto;
+  font-size: 0.86rem;
+  color: var(--muted);
+  font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+
+/* ============================================================
+   9. BIGGER SCREENS
+   Phone first: this block turns the single column into a grid
+   on a laptop, and shows the menu links instead of the button.
+   ============================================================ */
+@media (min-width: 700px) {
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gallery {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .contact {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .hero {
+    padding: 72px 24px 52px;
+  }
+
+  .section {
+    padding: 56px 24px;
+  }
+}
+
+/* ============================================================
+   10. SMALL SCREENS
+   The menu links hide behind the Menu button. script.js opens it.
+   ============================================================ */
+@media (max-width: 699px) {
+  .menu-button {
+    display: inline-block;
+  }
+
+  .nav {
+    display: none;
+    width: 100%;
+  }
+
+  /* script.js adds this class when the button is pressed. */
+  .nav.is-open {
+    display: block;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    gap: 0;
+    padding: 8px 0 4px;
+    border-top: 1px solid var(--line);
+  }
+
+  .nav li {
+    padding: 8px 0;
+  }
+
+  .header-inner {
+    flex-wrap: wrap;
+  }
+}
