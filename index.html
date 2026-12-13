@@ -1,137 +1,241 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Demo Bakery | Practice landing page</title>
-  <meta name="description" content="A practice landing page layout for a small bakery. Sample content only.">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forn El Balad | Bakery &amp; sourdough, Maadi, Cairo</title>
+<meta name="description" content="A neighbourhood bakery in Maadi, Cairo. Sourdough, baguettes, croissants and simple cakes, baked every morning and sold until they run out. Order on WhatsApp.">
+<meta name="theme-color" content="#fbf6ee">
+<meta property="og:title" content="Forn El Balad | Bakery in Maadi, Cairo">
+<meta property="og:description" content="Sourdough, baguettes and pastries, baked every morning in Maadi.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%239c3b1b'/%3E%3Ctext x='32' y='44' font-family='system-ui,sans-serif' font-size='30' font-weight='700' fill='%23fff' text-anchor='middle'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- ============================================================
-       DEMO NOTICE
-       This whole page is a practice sample. The bakery name, the
-       prices, the hours and the photos are all placeholders.
-       ============================================================ -->
-  <p class="demo-bar">Demo project: a sample landing page for a small bakery. The name, prices and photos are placeholders, not a real business.</p>
+<p class="sample-bar">
+  Sample project. Forn El Balad is a fictional bakery built as a portfolio
+  piece: the address and phone number are invented, the prices are typical
+  Cairo prices.
+</p>
 
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="#top">
-        <span class="mark" aria-hidden="true">DB</span>
-        <span class="brand-name">Demo Bakery</span>
-      </a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="mark" aria-hidden="true">F</span>
+      <span class="brand-text">
+        <span class="brand-name">Forn El Balad</span>
+        <span class="brand-sub">فرن البلد</span>
+      </span>
+    </a>
 
-      <!-- The menu button only shows on a phone. script.js opens the menu. -->
-      <button id="menu-button" class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
-        Menu
-      </button>
+    <button id="menu-button" class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">
+      Menu
+    </button>
 
-      <nav id="site-nav" class="nav" aria-label="Main">
-        <ul>
-          <li><a href="#menu">Menu</a></li>
-          <li><a href="#gallery">Gallery</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+    <nav id="site-nav" class="nav" aria-label="Main">
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#oven">Oven times</a></li>
+        <li><a href="#find-us">Find us</a></li>
+      </ul>
+      <a class="button button-small" href="https://wa.me/201000000000?text=Hello%20Forn%20El%20Balad%2C%20I%20would%20like%20to%20order">Order</a>
+    </nav>
+  </div>
+</header>
 
-  <main id="top">
+<main id="top">
 
-    <!-- ============================================================
-         HERO
-         The first thing a visitor sees. One promise, two buttons.
-         ============================================================ -->
-    <section class="hero">
-      <p class="kicker">Baked every morning</p>
-      <h1>Fresh bread, made by hand in small batches</h1>
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">Maadi, Cairo</p>
+      <h1>Bread out of the oven at seven, every morning.</h1>
       <p class="hero-text">
-        Sourdough, croissants and simple cakes, baked before the sun is up and sold
-        until they run out. Order on WhatsApp and pick it up the same day.
+        Sourdough, baguettes, croissants and a couple of simple cakes. We bake
+        once a day, in small batches, and close when the shelves are empty.
+        Order on WhatsApp and pick it up the same morning.
       </p>
-      <div class="hero-buttons">
-        <!-- Replace the number in the wa.me link with the real one. -->
-        <a class="button button-main" href="https://wa.me/201000000000?text=Hello%2C%20I%20would%20like%20to%20order">Order on WhatsApp</a>
-        <a class="button" href="#menu">See the menu</a>
+      <p class="hero-actions">
+        <a class="button" href="https://wa.me/201000000000?text=Hello%20Forn%20El%20Balad%2C%20I%20would%20like%20to%20order">Order on WhatsApp</a>
+        <a class="button button-quiet" href="#menu">See the menu</a>
+      </p>
+      <ul class="facts">
+        <li><strong>Open</strong> Sunday to Thursday, 7:00 to 15:00</li>
+        <li><strong>Closed</strong> Fridays</li>
+        <li><strong>Pickup</strong> from the shop, or delivery in Maadi</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="menu">
+    <div class="wrap">
+      <h2>The menu</h2>
+      <p class="section-lead">What comes out of the oven on a normal day.</p>
+
+      <div class="menu-grid">
+
+        <div class="menu-block">
+          <h3>Breads</h3>
+          <ul class="items">
+            <li>
+              <span class="item-name">Country sourdough, 900 g</span>
+              <span class="price">120 EGP</span>
+              <span class="item-note">White flour, 24 hour ferment, dark crust.</span>
+            </li>
+            <li>
+              <span class="item-name">Whole wheat sourdough, 800 g</span>
+              <span class="price">130 EGP</span>
+              <span class="item-note">Stone ground wheat, a denser crumb that holds for days.</span>
+            </li>
+            <li>
+              <span class="item-name">Olive and za'atar sourdough</span>
+              <span class="price">165 EGP</span>
+              <span class="item-note">Green olives and wild thyme folded through by hand.</span>
+            </li>
+            <li>
+              <span class="item-name">White baguette</span>
+              <span class="price">70 EGP</span>
+              <span class="item-note">Baked twice a day, 7:00 and 11:00.</span>
+            </li>
+            <li>
+              <span class="item-name">Baladi-style whole wheat loaf</span>
+              <span class="price">45 EGP</span>
+              <span class="item-note">Soft, flat and made for foul and cheese.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-block">
+          <h3>Pastries</h3>
+          <ul class="items">
+            <li>
+              <span class="item-name">Butter croissant</span>
+              <span class="price">80 EGP</span>
+              <span class="item-note">Laminated over three days, folded by hand.</span>
+            </li>
+            <li>
+              <span class="item-name">Pain au chocolat</span>
+              <span class="price">95 EGP</span>
+              <span class="item-note">Two batons of dark chocolate.</span>
+            </li>
+            <li>
+              <span class="item-name">Almond croissant</span>
+              <span class="price">110 EGP</span>
+              <span class="item-note">Filled with frangipane, dusted with sugar.</span>
+            </li>
+            <li>
+              <span class="item-name">Cinnamon bun</span>
+              <span class="price">85 EGP</span>
+              <span class="item-note">Cardamom in the dough, a little cream cheese on top.</span>
+            </li>
+            <li>
+              <span class="item-name">Sesame pretzel</span>
+              <span class="price">55 EGP</span>
+              <span class="item-note">Chewy, salty, best still warm.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="menu-block">
+          <h3>Cakes and sweets</h3>
+          <ul class="items">
+            <li>
+              <span class="item-name">Lemon and almond cake, slice</span>
+              <span class="price">95 EGP</span>
+              <span class="item-note">Whole lemons, ground almonds, thin sugar glaze.</span>
+            </li>
+            <li>
+              <span class="item-name">Basbousa with cream, piece</span>
+              <span class="price">70 EGP</span>
+              <span class="item-note">Semolina, syrup, a thick layer of eshta.</span>
+            </li>
+            <li>
+              <span class="item-name">Date and tahini loaf cake</span>
+              <span class="price">220 EGP</span>
+              <span class="item-note">Whole cake, keeps for a week in a tin.</span>
+            </li>
+            <li>
+              <span class="item-name">Chocolate fudge brownie</span>
+              <span class="price">85 EGP</span>
+              <span class="item-note">Dark chocolate, a pinch of salt on top.</span>
+            </li>
+          </ul>
+        </div>
+
       </div>
-    </section>
 
-    <!-- ============================================================
-         MENU
-         Three example items. Prices are placeholders.
-         ============================================================ -->
-    <section class="section" id="menu">
-      <h2>Today's menu</h2>
-      <p class="section-lead">A small selection, changed with the season.</p>
+      <p class="menu-note">
+        Prices in Egyptian pounds. A whole cake or a large order needs a day's
+        notice: message us and we will tell you what is possible.
+      </p>
+    </div>
+  </section>
 
-      <div class="cards">
-        <article class="card">
-          <h3>Sourdough loaf</h3>
-          <p>Slow proved for 24 hours, with a dark crust and an open crumb.</p>
-          <p class="price">00 EGP</p>
-        </article>
+  <section class="section section-warm" id="oven">
+    <div class="wrap">
+      <h2>Oven times</h2>
+      <p class="section-lead">When each thing comes out. Come early for the bread.</p>
 
-        <article class="card">
-          <h3>Butter croissant</h3>
-          <p>Laminated by hand, folded five times, baked twice a day.</p>
-          <p class="price">00 EGP</p>
-        </article>
+      <ol class="timeline">
+        <li>
+          <span class="time">7:00</span>
+          <span class="what"><strong>Sourdough and baguettes.</strong> The first and biggest bake of the day.</span>
+        </li>
+        <li>
+          <span class="time">9:00</span>
+          <span class="what"><strong>Croissants and pain au chocolat.</strong> Warm for about an hour.</span>
+        </li>
+        <li>
+          <span class="time">11:00</span>
+          <span class="what"><strong>Second baguettes, pretzels, cinnamon buns.</strong></span>
+        </li>
+        <li>
+          <span class="time">12:30</span>
+          <span class="what"><strong>Cakes, basbousa and brownies.</strong> Sold by the slice until we close.</span>
+        </li>
+      </ol>
+    </div>
+  </section>
 
-        <article class="card">
-          <h3>Lemon cake</h3>
-          <p>Whole lemons, a little almond, and a thin sugar glaze.</p>
-          <p class="price">00 EGP</p>
-        </article>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         GALLERY
-         Placeholder tiles instead of photos, so the layout can be
-         seen without borrowing someone else's pictures. Swap each
-         div for an <img> when you have real photos.
-         ============================================================ -->
-    <section class="section" id="gallery">
-      <h2>From the oven</h2>
-      <p class="section-lead">Placeholder tiles. Replace them with real photos.</p>
-
-      <div class="gallery">
-        <div class="tile"><span>Photo 1</span></div>
-        <div class="tile"><span>Photo 2</span></div>
-        <div class="tile"><span>Photo 3</span></div>
-        <div class="tile"><span>Photo 4</span></div>
-      </div>
-    </section>
-
-    <!-- ============================================================
-         CONTACT
-         ============================================================ -->
-    <section class="section" id="contact">
+  <section class="section" id="find-us">
+    <div class="wrap">
       <h2>Find us</h2>
-      <div class="contact">
+      <div class="contact-grid">
         <div>
           <h3>Address</h3>
-          <p>Street name, building number<br>Cairo, Egypt</p>
+          <p>27 Street 9, Maadi<br> Cairo, Egypt</p>
+          <p class="muted">Two minutes from the Metro, on the corner with the pharmacy.</p>
         </div>
         <div>
           <h3>Opening hours</h3>
-          <p>Every day, 7:00 until 15:00<br>Closed on Fridays</p>
+          <table class="hours">
+            <tr><th>Sunday to Thursday</th><td>7:00 - 15:00</td></tr>
+            <tr><th>Friday</th><td>Closed</td></tr>
+            <tr><th>Saturday</th><td>7:00 - 13:00</td></tr>
+          </table>
         </div>
         <div>
           <h3>Order</h3>
-          <p><a href="https://wa.me/201000000000?text=Hello%2C%20I%20would%20like%20to%20order">WhatsApp us</a><br>Pick up only</p>
+          <p>
+            <a href="https://wa.me/201000000000?text=Hello%20Forn%20El%20Balad%2C%20I%20would%20like%20to%20order">WhatsApp</a><br>
+            <a href="tel:+201000000000">0100 000 0000</a>
+          </p>
+          <p class="muted">Pickup from the shop, or delivery inside Maadi for 30 EGP.</p>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-  </main>
+</main>
 
-  <footer class="site-footer">
-    <p>Practice project, built with plain HTML, CSS and JavaScript. <a href="https://karemdawud.github.io/">Back to my page</a></p>
-  </footer>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Forn El Balad, Maadi, Cairo. Sample project, built with plain HTML, CSS and JavaScript.</p>
+    <p><a href="https://karemdawud.github.io/">Back to Karem's page</a></p>
+  </div>
+</footer>
 
-  <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
