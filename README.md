@@ -1,50 +1,76 @@
-# Demo Bakery (practice landing page)
+# Forn El Balad: bakery landing page
 
-A one-page landing layout for a small bakery, built with plain HTML, CSS and
-JavaScript. This is a **practice project**: the bakery, the prices, the address
-and the opening hours are all placeholders, and the photos are empty tiles. No
-real business is represented.
+A one-page site for a small neighbourhood bakery: the menu, the oven times, the
+address and an order button. Plain HTML, CSS and a little JavaScript. No
+frameworks, no build step.
 
-Live page: https://karemdawud.github.io/bakery-landing/
+**This is a sample project.** Forn El Balad is a fictional bakery, built as a
+portfolio piece. The address and phone number are invented. The prices are
+typical Cairo prices for 2026.
 
-## How to run it
-
-Nothing to install and nothing to build.
-
-- Open the live page above, or
-- keep the three files in one folder and double-click `index.html`.
-
-## What is on the page
-
-1. A thin bar at the top saying it is a demo.
-2. Header with the name, a menu button on phones, and three links.
-3. Hero: one promise, a short paragraph and two buttons, one of them WhatsApp.
-4. Menu: three example products with placeholder prices.
-5. Gallery: four placeholder tiles, ready to be swapped for real photos.
-6. Contact: address, opening hours and an order link.
-7. Footer with the demo note.
+The live page: https://karemdawud.github.io/bakery-landing/
 
 ## The files
 
-| File | What it does |
+| File | What it is |
 | --- | --- |
-| `index.html` | All the words and the structure. |
-| `style.css` | Colours, spacing, and the phone layout. |
-| `script.js` | Opens and closes the menu on a phone. |
+| `index.html` | The words: header, hero, menu, oven times, find us, footer. |
+| `style.css` | How it looks: colours, type, the menu columns, the phone layout. |
+| `script.js` | One job: open and close the menu on a phone. |
+| `README.md` | This file. |
 
-## Turning it into a real page for a real business
+## What is on the page
 
-1. **Name and logo.** In `index.html`, change "Demo Bakery" in the header and in
-   `<title>`. The square mark with "DB" is plain text, so it can stay or go.
-2. **WhatsApp number.** Both links look like
-   `https://wa.me/201000000000?text=...`. Replace `201000000000` with the
-   business number, country code first and no plus sign.
-3. **Prices.** They are written as `00 EGP` on purpose. Replace with real ones.
-4. **Photos.** Each gallery tile is a `<div class="tile">`. Replace a whole tile
-   with `<img src="photo-1.jpg" alt="Sourdough loaves on a tray">` and keep the
-   alt text describing the photo.
-5. **Address and hours.** In the contact section, replace the placeholder text.
-6. **Colours.** In `style.css`, the `:root` block at the top holds every colour.
-   `--accent` is the orange.
-7. **Remove the demo bar.** Delete the `<p class="demo-bar">` line once the page
-   is for a real business.
+1. **Sample notice.** The black line at the top, so nobody mistakes it for a real shop.
+2. **Header.** The name, the Arabic name under it, three links and an Order button.
+3. **Hero.** One line about the bakery, a short paragraph, two buttons and a row of facts.
+4. **The menu.** Three columns: breads, pastries, cakes and sweets.
+5. **Oven times.** What comes out of the oven, and when.
+6. **Find us.** Address, opening hours table, WhatsApp and phone.
+7. **Footer.** The sample note and a link back to the portfolio.
+
+## How to change the menu
+
+Open `index.html` and find the `<div class="menu-grid">` block. Each dish is one
+`<li>`:
+
+```html
+<li>
+  <span class="item-name">Butter croissant</span>
+  <span class="price">80 EGP</span>
+  <span class="item-note">Laminated over three days, folded by hand.</span>
+</li>
+```
+
+Copy a whole `<li>` block to add a dish, delete one to remove it. Change only the
+words between `>` and `<`.
+
+## How to change the hours and the address
+
+- The hours are in the table inside `<section id="find-us">`, and again in the
+  hero facts at the top of the page.
+- The address is the first block in that section.
+- The order links all point at `https://wa.me/201000000000`. Replace that number
+  with a real one, in international form with no plus sign and no spaces, and
+  change the text in `?text=` if you want a different first message.
+
+## How to change the colours
+
+The first block of `style.css` holds every colour:
+
+```css
+:root {
+  --bg: #fbf6ee;      /* the page behind everything */
+  --surface: #ffffff; /* cards */
+  --warm: #f4e9d8;    /* the tinted band */
+  --ink: #241a12;     /* the main writing */
+  --muted: #6c5c4d;   /* smaller, greyer writing */
+  --line: #e3d5c2;    /* thin borders */
+  --accent: #9c3b1b;  /* links, buttons, prices */
+}
+```
+
+## How the live page updates
+
+GitHub Pages builds this site from the repository. Commit a change and the live
+page updates by itself in about a minute.
